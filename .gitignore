@@ -1,0 +1,21 @@
+# Keep generated reports, caches, and local configuration out of the public repository.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+tmp/
+temp/
+*.log
+.env
+.env.*
+local-profile.yaml
+private-evidence/
+rendered/
+outputs/
+~$*
+.#*

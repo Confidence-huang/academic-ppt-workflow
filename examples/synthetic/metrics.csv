@@ -1,0 +1,3 @@
+condition,score_percent,latency_ms
+Baseline,68.0,82
+Proposed,76.4,61

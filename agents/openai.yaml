@@ -1,0 +1,3 @@
+display_name: Academic PPT Workflow
+short_description: Route ordinary-language PPT requests through editable generation, native acceptance, PDF QA, and repair.
+default_prompt: Use this Skill for a natural-language PPT request; derive page routes from the input shape and record every required acceptance gate.

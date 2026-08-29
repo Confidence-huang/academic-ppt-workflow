@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.0",
+  "requestedFormat": "pptx",
+  "inputs": [
+    {"id": "ordinary-content", "kind": "ordinary", "path": "examples/synthetic/outline.txt"},
+    {"id": "metrics", "kind": "data", "path": "examples/synthetic/metrics.csv"},
+    {"id": "results-chart", "kind": "chart", "path": "examples/synthetic/metrics.csv"},
+    {"id": "method-process", "kind": "complex-structure", "path": "examples/synthetic/process.json"},
+    {"id": "reference-image", "kind": "reference-image", "path": "examples/synthetic/reference-image.svg"}
+  ]
+}

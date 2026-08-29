@@ -1,0 +1,5 @@
+{
+  "label": "SYNTHETIC TEST DATA — NOT RESEARCH RESULTS",
+  "nodes": ["Collect", "Link", "Review", "Report"],
+  "edges": [["Collect", "Link"], ["Link", "Review"], ["Review", "Report"]]
+}

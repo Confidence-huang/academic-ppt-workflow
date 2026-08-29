@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#10253f"/>
+  <rect x="36" y="40" width="568" height="280" rx="24" fill="#1c4165" stroke="#67e8f9" stroke-width="4"/>
+  <circle cx="170" cy="180" r="62" fill="#67e8f9"/>
+  <path d="M150 180h40M170 160v40" stroke="#10253f" stroke-width="10" stroke-linecap="round"/>
+  <text x="260" y="160" fill="#f8fafc" font-size="28" font-family="sans-serif">Synthetic route fixture</text>
+  <text x="260" y="205" fill="#bae6fd" font-size="20" font-family="sans-serif">SYNTHETIC TEST DATA</text>
+  <text x="260" y="240" fill="#bae6fd" font-size="20" font-family="sans-serif">NOT RESEARCH RESULTS</text>
+</svg>
